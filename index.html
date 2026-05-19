@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portfolio of Naufal Saifullah Yusuf, an Information Technology student focused on AI/ML, mobile development, backend systems, IoT, and cybersecurity-aware product engineering."
+    />
+    <meta name="theme-color" content="#080b0a" />
+    <title>Naufal Saifullah Yusuf - AI, Mobile, and Security-Aware Engineering</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <canvas id="field" aria-hidden="true"></canvas>
+    <div class="page-grid" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark">NSY</span>
+        <span class="brand-text">Naufal</span>
+      </a>
+
+      <nav class="site-nav" data-nav aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme">
+          <i data-lucide="sun"></i>
+        </button>
+        <button class="icon-button menu-button" type="button" data-menu-toggle aria-label="Open menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="pulse-dot"></span>
+              Open to AI / software engineering internships
+            </p>
+            <h1>Naufal Saifullah Yusuf</h1>
+            <p class="hero-lede">
+              Information Technology student at Telkom University building AI, mobile,
+              backend, IoT, and security-aware systems that move from prototype to field use.
+            </p>
+
+            <div class="role-line" aria-label="Current focus">
+              <span>Currently focused on</span>
+              <strong data-rotator>multi-agent medical AI</strong>
+            </div>
+
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="btn primary" href="#work">
+                <i data-lucide="sparkles"></i>
+                View selected work
+              </a>
+              <a class="btn ghost" href="assets/naufal-cv.pdf">
+                <i data-lucide="download"></i>
+                Download CV
+              </a>
+              <a class="btn icon-link" href="https://github.com/lasakawatch" target="_blank" rel="noreferrer">
+                <i data-lucide="github"></i>
+                GitHub
+              </a>
+            </div>
+
+            <dl class="hero-stats" aria-label="Portfolio highlights">
+              <div>
+                <dt data-count="3.85">0</dt>
+                <dd>GPA / 4.00</dd>
+              </div>
+              <div>
+                <dt data-count="54305">0</dt>
+                <dd>PlantVillage images</dd>
+              </div>
+              <div>
+                <dt data-count="57">0</dt>
+                <dd>Dermatology KB entries</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-visual" aria-label="Naufal profile overview">
+            <div class="profile-shell">
+              <img src="assets/profile.jpg" alt="Portrait of Naufal Saifullah Yusuf" />
+              <div class="profile-caption">
+                <span>Jakarta, Indonesia</span>
+                <strong>AI / ML - Mobile - Backend</strong>
+              </div>
+            </div>
+
+            <div class="system-panel">
+              <div class="panel-head">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <pre aria-label="Profile command output"><code>$ naufal --signal
+focus: safety-first AI, mobile apps, IoT
+stack: Python, Kotlin, Dart, FastAPI, Flutter
+mode: build, evaluate, document, iterate</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about" aria-labelledby="about-title">
+        <div class="container split-layout">
+          <div>
+            <p class="section-kicker">Profile</p>
+            <h2 id="about-title">From analytical reverse-engineering curiosity to useful products.</h2>
+          </div>
+          <div class="about-copy">
+            <p>
+              I am an Information Technology undergraduate at Telkom University with hands-on
+              work across AI/ML, mobile apps, backend APIs, IoT, web systems, and basic
+              cybersecurity. My strongest projects sit where practical software meets risk:
+              medical AI guardrails, adversarial ML experiments, smart farming workflows, and
+              field-tested IoT prototypes.
+            </p>
+            <div class="signal-list" aria-label="Working principles">
+              <span>Build end-to-end</span>
+              <span>Measure behavior</span>
+              <span>Design for users</span>
+              <span>Document clearly</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section work-section" id="work" aria-labelledby="work-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Selected Work</p>
+              <h2 id="work-title">Projects with research depth, field context, and real product thinking.</h2>
+            </div>
+            <a class="text-link" href="https://github.com/lasakawatch" target="_blank" rel="noreferrer">
+              Explore all GitHub repos
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+          </div>
+
+          <div class="filter-bar" role="list" aria-label="Filter projects">
+            <button class="filter-button is-active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="ai">AI / ML</button>
+            <button class="filter-button" type="button" data-filter="mobile">Mobile</button>
+            <button class="filter-button" type="button" data-filter="research">Research</button>
+            <button class="filter-button" type="button" data-filter="iot">IoT</button>
+            <button class="filter-button" type="button" data-filter="web">Web</button>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card is-featured" data-tags="ai mobile research backend" data-project="dermaaid">
+              <div class="project-media">
+                <img src="assets/dermaaid-hero.png" alt="Medical AI mobile concept for DermaAid" />
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>2026</span>
+                  <span>Research / Health AI</span>
+                </div>
+                <h3>DermaAid - Multi-Agent RAG Dermatology Assistant</h3>
+                <p>
+                  Safety-first dermatology AI assistant with RAG, multi-agent
+                  validation, mobile scan flow, and documented testing evidence.
+                </p>
+                <div class="mini-metrics">
+                  <span><strong>107/107</strong> hard tests</span>
+                  <span><strong>57/57</strong> stress pass</span>
+                  <span><strong>4.47/5</strong> LLM judge</span>
+                </div>
+                <div class="tag-row">
+                  <span>FastAPI</span>
+                  <span>LangGraph</span>
+                  <span>Qdrant</span>
+                  <span>Guardrails</span>
+                </div>
+                <div class="card-actions">
+                  <a class="text-link project-more" href="case-studies/dermaaid.html">
+                    Read case
+                    <i data-lucide="arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-tags="ai research cyber" data-project="plant">
+              <div class="project-media">
+                <img src="assets/plant-adversarial-accuracy.png" alt="Adversarial accuracy chart for MobileNetV2 plant disease experiment" />
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>2026</span>
+                  <span>Adversarial ML</span>
+                </div>
+                <h3>Plant Disease Adversarial ML</h3>
+                <p>
+                  TensorFlow pipeline evaluating MobileNetV2 plant disease classification
+                  under FGSM and PGD attacks with reproducible scripts and paper artifacts.
+                </p>
+                <div class="tag-row">
+                  <span>TensorFlow</span>
+                  <span>FGSM</span>
+                  <span>PGD</span>
+                  <span>LaTeX</span>
+                </div>
+                <div class="card-actions">
+                  <button class="text-link project-more" type="button" data-project-open="plant">
+                    Read case
+                    <i data-lucide="arrow-right"></i>
+                  </button>
+                  <a class="icon-only-link" href="https://github.com/lasakawatch/plant-adversarial-ml" target="_blank" rel="noreferrer" aria-label="Open Plant Adversarial ML on GitHub">
+                    <i data-lucide="github"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-tags="ai mobile research backend" data-project="skinscan">
+              <div class="project-media">
+                <img src="assets/dermaaid-architecture.png" alt="Architecture concept for mobile dermatology AI system" />
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>2026</span>
+                  <span>Mobile AI</span>
+                </div>
+                <h3>SkinScan - AI Skin Disease Detection App</h3>
+                <p>
+                  Flutter and Node.js mobile app using TensorFlow Lite for on-device skin
+                  disease scanning, chatbot flow, doctor list, news, and scan history.
+                </p>
+                <div class="tag-row">
+                  <span>Flutter</span>
+                  <span>Node.js</span>
+                  <span>TFLite</span>
+                  <span>ResNet50</span>
+                </div>
+                <div class="card-actions">
+                  <button class="text-link project-more" type="button" data-project-open="skinscan">
+                    Read case
+                    <i data-lucide="arrow-right"></i>
+                  </button>
+                  <a class="icon-only-link" href="https://github.com/lasakawatch/SkinScan" target="_blank" rel="noreferrer" aria-label="Open SkinScan on GitHub">
+                    <i data-lucide="github"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-tags="ai mobile iot" data-project="vegrin">
+              <div class="project-media">
+                <img src="assets/oxygrants-activity-07.jpeg" alt="VEGRIN presentation with Moratelindo and Oxygrants team" />
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>2025 - 2026</span>
+                  <span>Smart Farming</span>
+                </div>
+                <h3>VEGRIN / AI Sentinel</h3>
+                <p>
+                  Oxygrants smart farming project with Moratelindo/Oxygen.id:
+                  mobile AI scan, IoT monitoring, farmer education, and field implementation.
+                </p>
+                <div class="mini-metrics">
+                  <span><strong>6 mo</strong> contract</span>
+                  <span><strong>61</strong> sensor points</span>
+                  <span><strong>Rp50M</strong> CSR grant</span>
+                </div>
+                <div class="tag-row">
+                  <span>React Native</span>
+                  <span>Gemini AI</span>
+                  <span>Figma</span>
+                  <span>CSR</span>
+                  <span>IoT</span>
+                </div>
+                <div class="card-actions">
+                  <a class="text-link project-more" href="case-studies/vegrin.html">
+                    Read case
+                    <i data-lucide="arrow-right"></i>
+                  </a>
+                  <a class="icon-only-link" href="https://github.com/lasakawatch/AI_Sentinel" target="_blank" rel="noreferrer" aria-label="Open AI Sentinel on GitHub">
+                    <i data-lucide="github"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-tags="iot mobile web" data-project="pasti">
+              <div class="project-media">
+                <img src="assets/innovillage-team-highlight.jpg" alt="TechCare Innovators team highlight for Innovillage project" />
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>2024 - 2025</span>
+                  <span>IoT Social Impact</span>
+                </div>
+                <h3>PASTI / SASIPAH Innovillage</h3>
+                <p>
+                  BUMN-backed Innovillage social project in Desa Muara Purba Nauli:
+                  solar-powered IoT, PASTI mobile app, farmer training, and marketplace access.
+                </p>
+                <div class="mini-metrics">
+                  <span><strong>Rp15M+</strong> funding</span>
+                  <span><strong>15</strong> farmer families</span>
+                  <span><strong>Top 165</strong> Innovillage</span>
+                </div>
+                <div class="tag-row">
+                  <span>ESP</span>
+                  <span>MQTT</span>
+                  <span>Flutter</span>
+                  <span>Agree</span>
+                </div>
+                <div class="card-actions">
+                  <a class="text-link project-more" href="case-studies/sasipah.html">
+                    Read case
+                    <i data-lucide="arrow-right"></i>
+                  </a>
+                  <a class="icon-only-link" href="https://innovillage.id/katalog/portfolio/meningkatkan-kesejahteraan-petani-melalui-teknolo" target="_blank" rel="noreferrer" aria-label="Open Innovillage portfolio page">
+                    <i data-lucide="external-link"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-tags="web backend" data-project="pemweb">
+              <div class="project-media code-media" aria-label="Laravel web project preview">
+                <div class="browser-bar">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="code-preview">
+                  <span>Route::get('/dashboard')</span>
+                  <span>Auth + products + admin</span>
+                  <span>Laravel / Blade / MySQL</span>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span>2025</span>
+                  <span>Web Engineering</span>
+                </div>
+                <h3>Tubes PemWeb - Laravel System</h3>
+                <p>
+                  Team web programming project using Laravel, Blade, PHP, Tailwind CSS,
+                  authentication, database migrations, and documented Git workflow.
+                </p>
+                <div class="tag-row">
+                  <span>Laravel</span>
+                  <span>PHP</span>
+                  <span>Blade</span>
+                  <span>MySQL</span>
+                </div>
+                <div class="card-actions">
+                  <button class="text-link project-more" type="button" data-project-open="pemweb">
+                    Read case
+                    <i data-lucide="arrow-right"></i>
+                  </button>
+                  <a class="icon-only-link" href="https://github.com/lasakawatch/Tubes-PemWeb" target="_blank" rel="noreferrer" aria-label="Open Tubes PemWeb on GitHub">
+                    <i data-lucide="github"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section research-section" id="research" aria-labelledby="research-title">
+        <div class="container research-layout">
+          <div>
+            <p class="section-kicker">Thesis Direction</p>
+            <h2 id="research-title">Safety-first medical AI with multi-agent RAG and guardrails.</h2>
+            <p>
+              My TA/proposal direction focuses on reducing hallucination risk in dermatology
+              assistant systems through a multi-agent RAG pipeline, quantitative guardrail
+              tests, and mobile-aware deployment choices.
+            </p>
+            <div class="research-metrics">
+              <div>
+                <strong>5</strong>
+                <span>guardrail layers</span>
+              </div>
+              <div>
+                <strong>44</strong>
+                <span>adversarial scenarios planned</span>
+              </div>
+              <div>
+                <strong>4</strong>
+                <span>core metrics</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pipeline" aria-label="DermaAid pipeline">
+            <div class="pipeline-node">Input Rails</div>
+            <div class="pipeline-node">Diagnostic Agent</div>
+            <div class="pipeline-node">Retrieval Agent</div>
+            <div class="pipeline-node">Critic Agent</div>
+            <div class="pipeline-node">Rule Validator</div>
+            <div class="pipeline-node">Output Rails</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">Experience</p>
+              <h2 id="experience-title">Learning through field work, prototypes, and documented experiments.</h2>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <time>Nov 2025 - Apr 2026</time>
+              <div>
+                <div class="timeline-company">
+                  <img src="assets/moratelindo-logo.png" alt="Moratelindo logo" />
+                  <span>PT Mora Telematika Indonesia Tbk / Oxygen.id</span>
+                </div>
+                <h3>Contract AI Engineer and Mobile Developer - Oxygrants / VEGRIN</h3>
+                <p>
+                  Six-month contract contributing to AI feature planning, mobile product flow,
+                  IoT evidence, and user research synthesis for VEGRIN under Moratelindo's
+                  Oxygrants CSR program.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <time>Oct 2024 - Feb 2025</time>
+              <div>
+                <h3>IoT Specialist - Innovillage / TechCare Innovators</h3>
+                <p>
+                  Designed and integrated IoT hardware, server communication, and mobile
+                  visualization for a rice-field pest deterrence prototype used in a social innovation project.
+                </p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <time>Sep 2023 - Jun 2027</time>
+              <div>
+                <h3>Bachelor of Information Technology - Telkom University</h3>
+                <p>
+                  GPA 3.85/4.00, focused on software engineering, machine learning,
+                  mobile development, backend/cloud systems, cybersecurity basics, and networking.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="container skills-layout">
+          <div>
+            <p class="section-kicker">Toolbox</p>
+            <h2 id="skills-title">A practical stack for AI products that need to run, explain, and survive testing.</h2>
+          </div>
+
+          <div class="skill-columns">
+            <div class="skill-group">
+              <h3>Programming</h3>
+              <p>Python, Kotlin, Dart, Java, C++, JavaScript/TypeScript, PHP, SQL</p>
+            </div>
+            <div class="skill-group">
+              <h3>AI / ML</h3>
+              <p>TensorFlow, TensorFlow Lite, CNN, MobileNetV2, ResNet50, FGSM, PGD, Colab, WSL2</p>
+            </div>
+            <div class="skill-group">
+              <h3>Backend / Data</h3>
+              <p>FastAPI, Node.js/Express, REST APIs, Firebase, Firestore, Room DB, Qdrant, JWT, MQTT</p>
+            </div>
+            <div class="skill-group">
+              <h3>Mobile / Web</h3>
+              <p>Android/Kotlin, Flutter, Next.js, Laravel, Tailwind CSS, HTML/CSS, responsive UI</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-panel">
+          <div>
+            <p class="section-kicker">Contact</p>
+            <h2 id="contact-title">Let's build something useful, measurable, and clean enough to present.</h2>
+            <p>
+              I am interested in internships and collaborations around AI engineering,
+              mobile apps, medical AI safety, smart farming technology, and security-aware systems.
+            </p>
+          </div>
+          <div class="contact-methods" aria-label="Contact links">
+            <a class="contact-card" href="mailto:naufalyusuf5@gmail.com">
+              <i data-lucide="mail"></i>
+              <span>Gmail</span>
+              <strong>naufalyusuf5@gmail.com</strong>
+            </a>
+            <a class="contact-card" href="https://www.linkedin.com/in/naufal-yusuf-a1137817b" target="_blank" rel="noreferrer">
+              <i data-lucide="linkedin"></i>
+              <span>LinkedIn</span>
+              <strong>Naufal Yusuf</strong>
+            </a>
+            <a class="contact-card" href="https://github.com/lasakawatch" target="_blank" rel="noreferrer">
+              <i data-lucide="github"></i>
+              <span>GitHub</span>
+              <strong>@lasakawatch</strong>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>Designed and built for Naufal Saifullah Yusuf.</span>
+        <a href="#home">Back to top</a>
+      </div>
+    </footer>
+
+    <dialog class="project-dialog" data-dialog>
+      <button class="icon-button dialog-close" type="button" data-dialog-close aria-label="Close project details">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="dialog-grid">
+        <div>
+          <p class="section-kicker" data-dialog-type>Case Study</p>
+          <h2 data-dialog-title>Project title</h2>
+          <p data-dialog-summary></p>
+          <div class="dialog-links" data-dialog-links></div>
+        </div>
+        <div class="dialog-details">
+          <div class="dialog-metrics" data-dialog-metrics></div>
+          <h3>Highlights</h3>
+          <ul data-dialog-points></ul>
+          <h3>Stack</h3>
+          <div class="tag-row" data-dialog-stack></div>
+          <div class="dialog-media-wrap" data-dialog-media-wrap>
+            <h3>Evidence</h3>
+            <div class="dialog-media" data-dialog-media></div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
